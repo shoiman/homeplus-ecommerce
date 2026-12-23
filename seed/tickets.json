@@ -1,0 +1,199 @@
+[
+  {
+    "file": "01-extra15-minimum",
+    "title": "EXTRA15 is rejected when the cart is exactly 200 ILS after promotions",
+    "labels": [
+      "bug",
+      "priority:medium",
+      "component:coupons"
+    ],
+    "closed": true
+  },
+  {
+    "file": "02-p006-threshold",
+    "title": "Big Shopping discount is given at exactly 500 ILS",
+    "labels": [
+      "bug",
+      "priority:medium",
+      "component:promotions"
+    ],
+    "closed": true
+  },
+  {
+    "file": "03-coupon-on-p003",
+    "title": "HOME10 is applied to items in a Buy 2 Get 1 set",
+    "labels": [
+      "bug",
+      "priority:high",
+      "component:coupons",
+      "component:promotions"
+    ],
+    "closed": true
+  },
+  {
+    "file": "04-second-coupon",
+    "title": "Invalid second coupon removes the coupon already applied",
+    "labels": [
+      "bug",
+      "priority:medium",
+      "component:coupons"
+    ],
+    "closed": true
+  },
+  {
+    "file": "05-cap-sum",
+    "title": "VIP25 with Cleaning Week is rejected with DISCOUNT_CAP_EXCEEDED",
+    "labels": [
+      "bug",
+      "priority:high",
+      "component:coupons"
+    ],
+    "closed": true
+  },
+  {
+    "file": "06-expired-coupon",
+    "title": "Coupon that expired in the cart is accepted at checkout",
+    "labels": [
+      "bug",
+      "priority:high",
+      "component:coupons",
+      "component:checkout"
+    ],
+    "closed": true
+  },
+  {
+    "file": "07-clearance-p005",
+    "title": "Clearance products get the Premium Brands discount",
+    "labels": [
+      "bug",
+      "priority:medium",
+      "component:promotions",
+      "component:catalog"
+    ],
+    "closed": true
+  },
+  {
+    "file": "08-p002-category",
+    "title": "Cleaning Week is not applied to newly imported products",
+    "labels": [
+      "bug",
+      "priority:medium",
+      "component:promotions",
+      "component:catalog"
+    ],
+    "closed": true
+  },
+  {
+    "file": "09-stale-price",
+    "title": "Product page shows the old price after a catalog update",
+    "labels": [
+      "bug",
+      "priority:high",
+      "component:catalog"
+    ],
+    "closed": true
+  },
+  {
+    "file": "10-double-refund",
+    "title": "Customers are refunded twice when the payment provider is slow",
+    "labels": [
+      "bug",
+      "incident",
+      "priority:high",
+      "component:orders"
+    ],
+    "closed": true
+  },
+  {
+    "file": "11-refund-current-price",
+    "title": "Refund is calculated from the current price instead of the order price",
+    "labels": [
+      "bug",
+      "priority:high",
+      "component:orders"
+    ],
+    "closed": true
+  },
+  {
+    "file": "12-decision-p006-base",
+    "title": "Decide: is the Big Shopping threshold checked before or after discounts",
+    "labels": [
+      "decision",
+      "priority:medium",
+      "component:promotions"
+    ],
+    "closed": true
+  },
+  {
+    "file": "13-decision-cap-fixed",
+    "title": "Decide: how the 40% cap works with fixed discounts",
+    "labels": [
+      "decision",
+      "priority:high",
+      "component:coupons"
+    ],
+    "closed": true
+  },
+  {
+    "file": "14-decision-freeship",
+    "title": "Decide: can FREESHIP be used together with another coupon",
+    "labels": [
+      "decision",
+      "priority:medium",
+      "component:coupons"
+    ],
+    "closed": true
+  },
+  {
+    "file": "15-vip25-race",
+    "title": "VIP25 can be used a fourth time with two parallel checkouts",
+    "labels": [
+      "bug",
+      "priority:high",
+      "component:coupons"
+    ],
+    "closed": false
+  },
+  {
+    "file": "16-free-delivery-lost",
+    "title": "Free delivery disappears after a coupon is applied",
+    "labels": [
+      "bug",
+      "priority:medium",
+      "component:promotions",
+      "component:checkout"
+    ],
+    "closed": false
+  },
+  {
+    "file": "17-decision-p003-return",
+    "title": "Decide: refund amount for a partial return of a Buy 2 Get 1 set",
+    "labels": [
+      "decision",
+      "priority:high",
+      "component:orders"
+    ],
+    "closed": false
+  },
+  {
+    "file": "18-decision-restore-coupon",
+    "title": "Decide: is a coupon use restored after the order is cancelled",
+    "labels": [
+      "decision",
+      "priority:medium",
+      "component:coupons",
+      "component:orders"
+    ],
+    "closed": false
+  },
+  {
+    "file": "19-cart-breakdown",
+    "title": "Show the discount breakdown in the cart",
+    "labels": [
+      "feature",
+      "priority:low",
+      "component:checkout"
+    ],
+    "closed": false
+  }
+]
