@@ -44,7 +44,7 @@ HOME10, EXTRA15, NEWUSER, CLEAN20, BABY10, VIP25 and FREESHIP. Conditions are li
 
 ## 6. Compatibility
 
-Promotions and coupons can be combined unless forbidden. A coupon is not applied to items that take part in P003 Buy 2 Get 1. FREESHIP can be combined with product promotions and coupons unless the terms of a specific promotion exclude delivery. The one-coupon-per-order rule still holds; the source document defines no separate exception for FREESHIP.
+Promotions and coupons can be combined unless forbidden. A coupon is not applied to items that take part in P003 Buy 2 Get 1. FREESHIP counts as the one coupon of the order. It can be combined with product promotions unless the terms of a specific promotion exclude delivery, but not with a second coupon (decision in ticket #15).
 
 ## 7. Example
 

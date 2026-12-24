@@ -46,7 +46,7 @@ Example: a product is in P003 Buy 2 Get 1 and the customer enters HOME10. The sy
 
 ### Rule 3. Only One Coupon
 
-Only one coupon is allowed per order. If the customer enters a second coupon, the system must replace the previous one after the new coupon has been validated successfully.
+Only one coupon is allowed per order. If the customer enters a second coupon, the system must replace the previous one after the new coupon has been validated successfully. FREESHIP is a coupon and counts as this one coupon (ticket #15).
 
 ### Rule 4. Promotion Priority
 
@@ -68,7 +68,7 @@ Example: the cart is 250 ILS, the promotion gives 20% off, so the amount after t
 
 ### Rule 7. Free Shipping Combination
 
-FREESHIP can be combined with any product promotions and coupons unless the terms of a specific promotion exclude delivery.
+FREESHIP counts as the one coupon of the order. It can be combined with product promotions unless the terms of a specific promotion exclude delivery, but not with a second coupon (decision in ticket #15).
 
 ### Rule 8. Discount Cap
 

@@ -35,7 +35,7 @@ A coupon is not applied to items that take part in P003 Buy 2 Get 1.
 
 ### Rule 3: Only One Coupon
 
-Only one coupon is allowed per order. A new coupon replaces the previous one after successful validation. A failed validation of the new coupon must not by itself remove the coupon that was applied before.
+Only one coupon is allowed per order. A new coupon replaces the previous one after successful validation. A failed validation of the new coupon must not by itself remove the coupon that was applied before. FREESHIP is a coupon and counts as this one coupon (ticket #15).
 
 ### Rule 4: Promotion Priority
 
@@ -55,7 +55,7 @@ The source file does not say which of the other coupons are single-use and which
 
 ### Rule 7: Free Shipping Combination
 
-FREESHIP can be combined with any product promotions and coupons unless the terms of a specific promotion exclude delivery. At the same time, Rule 3 limits an order to one coupon. The source file gives no explicit exception from the one-coupon rule for FREESHIP.
+FREESHIP counts as the one coupon of the order. It can be combined with product promotions unless the terms of a specific promotion exclude delivery, but not with a second coupon (decision in ticket #15).
 
 ### Rule 8: Discount Cap
 
@@ -95,6 +95,5 @@ These are proposed API statuses, not error codes listed in the source business f
 - How the 1,000-use limit is distributed.
 - Whether excluded products are also excluded from coupons.
 - How the 40% cap applies to fixed discounts and free items.
-- Whether FREESHIP is an exception to the one-coupon-per-order rule.
 
 These parameters require a separate business decision.
